@@ -1,0 +1,5 @@
+#version 130
+#include "/lib/settings.glsl"
+#include "/lib/uniforms.glsl"
+#include "/lib/math.glsl"
+#include "/lib/geometry.vsh"

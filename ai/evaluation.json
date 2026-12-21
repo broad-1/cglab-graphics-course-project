@@ -1,0 +1,10 @@
+{
+  "seed": 20261214,
+  "training_samples": 50000,
+  "test_samples": 12000,
+  "data": "Procedural scalar GI neighborhoods. No captured Minecraft training data.",
+  "raw_mse": 0.7894186973571777,
+  "bilateral_mse": 0.1238785982131958,
+  "network_mse": 0.12479221820831299,
+  "limitation": "Synthetic held-out results only. In-game quality and runtime benefit remain unproven."
+}

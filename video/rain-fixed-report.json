@@ -1,0 +1,136 @@
+{
+  "file": "CGLab_实机光影对比_雨景修正版.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 3180,
+  "seconds": 106,
+  "bytes": 176555952,
+  "layout": {
+    "leftSource": "vanilla.mp4",
+    "rightSource": "shader.mp4",
+    "sourcePixels": [
+      1920,
+      1080
+    ],
+    "eachDisplayedView": [
+      960,
+      540
+    ],
+    "panelTop": 270,
+    "sameSourceFrameIndex": true,
+    "rainSegmentSeconds": [
+      53,
+      65
+    ],
+    "rainStrength": 1.0,
+    "fullSourceView": true,
+    "cropping": false,
+    "stretching": false,
+    "independentCamera": false,
+    "movingDivider": false
+  },
+  "audio": false,
+  "colorGrading": false,
+  "source": "Minecraft Java 1.21.1 / Forge 52.0.16 / OptiFine J1 / CGLab v1.0",
+  "alignmentSamples": [
+    {
+      "shot": 1,
+      "frame": 210,
+      "matches": 651,
+      "inliers": 444,
+      "medianOffsetPx": [
+        -0.06805419921875,
+        0.010498046875
+      ],
+      "medianDistancePx": 0.4937908351421356
+    },
+    {
+      "shot": 2,
+      "frame": 600,
+      "matches": 830,
+      "inliers": 584,
+      "medianOffsetPx": [
+        -1.093505859375,
+        0.0556640625
+      ],
+      "medianDistancePx": 1.1843960285186768
+    },
+    {
+      "shot": 3,
+      "frame": 1000,
+      "matches": 677,
+      "inliers": 453,
+      "medianOffsetPx": [
+        0.04150390625,
+        -0.03704833984375
+      ],
+      "medianDistancePx": 0.32756251096725464
+    },
+    {
+      "shot": 4,
+      "frame": 1400,
+      "matches": 236,
+      "inliers": 184,
+      "medianOffsetPx": [
+        0.007080078125,
+        0.01983642578125
+      ],
+      "medianDistancePx": 0.2079952359199524
+    },
+    {
+      "shot": 5,
+      "frame": 1770,
+      "matches": 143,
+      "inliers": 109,
+      "medianOffsetPx": [
+        0.9501953125,
+        -0.19171142578125
+      ],
+      "medianDistancePx": 1.3209458589553833
+    },
+    {
+      "shot": 6,
+      "frame": 2130,
+      "matches": 644,
+      "inliers": 507,
+      "medianOffsetPx": [
+        -0.339111328125,
+        0.151702880859375
+      ],
+      "medianDistancePx": 0.6844720244407654
+    },
+    {
+      "shot": 7,
+      "frame": 2560,
+      "matches": 127,
+      "inliers": 105,
+      "medianOffsetPx": [
+        0.030029296875,
+        -0.0107421875
+      ],
+      "medianDistancePx": 0.14003056287765503
+    },
+    {
+      "shot": 8,
+      "frame": 3000,
+      "note": "Too dark for feature matching"
+    }
+  ],
+  "limitations": [
+    "Separately rendered passes have different procedural cloud and vegetation effects inherent to the shader packs.",
+    "Game particle and texture animation phases can differ between passes. Camera, scene geometry, game time and rain intensity are reused."
+  ],
+  "encodingSeconds": 65.61,
+  "validation": {
+    "decodedFrames": 3180,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30.0,
+    "duration": 106.0,
+    "sampledEmptyPanels": [],
+    "ffmpegDecodeErrors": ""
+  }
+}

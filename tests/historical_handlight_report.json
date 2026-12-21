@@ -1,0 +1,32 @@
+{
+  "units": "Weighted sRGB code values (0-255), not physical luminance",
+  "floor": {
+    "main_before": 84.46,
+    "main_after": 84.43,
+    "offhand_before": 84.42,
+    "offhand_after": 84.38,
+    "empty_after": 1.75
+  },
+  "edges": {
+    "main": {
+      "box": [
+        2175,
+        990,
+        2280,
+        1050
+      ],
+      "before": 15.98,
+      "after": 45.47
+    },
+    "offhand": {
+      "box": [
+        2400,
+        960,
+        2500,
+        1030
+      ],
+      "before": 14.95,
+      "after": 39.88
+    }
+  }
+}

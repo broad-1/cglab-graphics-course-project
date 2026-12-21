@@ -1,0 +1,6 @@
+numpy
+Pillow
+moderngl
+glfw
+nbtlib
+torch

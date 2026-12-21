@@ -1,0 +1,52 @@
+[
+  {
+    "stage": "day",
+    "screenshot": "day.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "dark_empty",
+    "screenshot": "dark_empty.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "dark_main_torch",
+    "screenshot": "dark_main_torch.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "dark_offhand_torch",
+    "screenshot": "dark_offhand_torch.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "dark_empty_again",
+    "screenshot": "dark_empty_again.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "sunset",
+    "screenshot": "sunset.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "night",
+    "screenshot": "night.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "rain",
+    "screenshot": "rain.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "water",
+    "screenshot": "water.png",
+    "source": "Minecraft F2 screenshot"
+  },
+  {
+    "stage": "gi",
+    "screenshot": "gi.png",
+    "source": "Minecraft F2 screenshot"
+  }
+]
